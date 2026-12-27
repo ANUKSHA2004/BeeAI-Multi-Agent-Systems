@@ -1,0 +1,50 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyc
+*.egg-info/
+
+# Virtual environments
+venv/
+.venv/
+env/
+my_env/
+
+# API keys and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.yaml
+secrets.yml
+
+# Logs
+*.log
+logs/
+
+# Build files
+build/
+dist/
+
+# Testing and cache
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+
+# IDE settings
+.vscode/
+.idea/
+.theia/
+
+# MacOS
+.DS_Store
+._*
+
+# Windows
+Thumbs.db
+desktop.ini
